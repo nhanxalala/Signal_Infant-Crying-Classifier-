@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+
+# Optional: skip generated artifacts (delete these lines if you want to commit them)
+# outputs/
+# figures/
+# poster.png
+# poster.pdf
+# trajectory_simulation.html
